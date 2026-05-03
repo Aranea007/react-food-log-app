@@ -4,9 +4,11 @@ import FoodterSAU from './../components/FoodterSAU'
 import { Link, useParams } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import supabase from './../services/supabaseClient'
+import { useNavigate } from 'react-router-dom'
  
 export default function EditFood() {
   const { id } = useParams()
+  const navigate = useNavigate()
  
   // สร้างตัวแปร State สำหรับข้อมูลบน component ที่ต้องบริหารจัดการ
   const [foodName, setFoodName] = useState('')
@@ -129,7 +131,7 @@ export default function EditFood() {
     alert('บันทึกข้อมูลการกินเรียบร้อยแล้วครับ') //สามารถใช้ Swal
  
     // ย้อนกลับไปยังหน้าแสดงข้อมูลการกินทั้งหมด
-    window.location.href = '/showallfood'
+    navigate('/showallfood')
   }
  
   //ส่วนของหน้าจอ
