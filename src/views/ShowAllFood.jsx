@@ -64,12 +64,7 @@ export default function ShowAllFood() {
       //อัพเดตตาราง  
       setFoods(foods.filter(food => food.id !== id))
     }
-
-
-
   }
-
-
   return (
     <>
       {/*ส่วนของรานละเอียดของหน้าแสดงข้อมูลการกินทั้งหมด*/}
